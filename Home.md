@@ -1,1 +1,1 @@
-Materialize Wordpress provides shortcodes which map directly to [http://materializecss.com/](http://materializecss.com/).
+Materialize Wordpress provides shortcodes which map directly to [http://materializecss.com/](http://materializecss.com/).   Once the plugin is installed and activated, the following examples are available within all posts and pages.
