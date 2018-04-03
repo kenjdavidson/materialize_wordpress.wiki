@@ -1,1 +1,1 @@
-Welcome to the materialize_wordpress wiki!
+Materialize Wordpress provides shortcodes which map directly to [http://materializecss.com/](http://materializecss.com/).
